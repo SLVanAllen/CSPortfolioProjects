@@ -1,0 +1,78 @@
+[{
+  "_id": {
+    "$oid": "69864ec36d7ea1e6d9b33be2"
+  },
+  "courseNumber": "MATH201",
+  "courseTitle": "Discrete Mathematics",
+  "prerequisites": []
+},
+{
+  "_id": {
+    "$oid": "69864ec36d7ea1e6d9b33be3"
+  },
+  "courseNumber": "CSCI300",
+  "courseTitle": "Introduction to Algorithms",
+  "prerequisites": [
+    "CSCI200",
+    "MATH201"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69864ec36d7ea1e6d9b33be4"
+  },
+  "courseNumber": "CSCI350",
+  "courseTitle": "Operating Systems",
+  "prerequisites": [
+    "CSCI300"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69864ec36d7ea1e6d9b33be5"
+  },
+  "courseNumber": "CSCI101",
+  "courseTitle": "Introduction to Programming in C++",
+  "prerequisites": [
+    "CSCI100"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69864ec36d7ea1e6d9b33be6"
+  },
+  "courseNumber": "CSCI100",
+  "courseTitle": "Introduction to Computer Science",
+  "prerequisites": []
+},
+{
+  "_id": {
+    "$oid": "69864ec36d7ea1e6d9b33be7"
+  },
+  "courseNumber": "CSCI301",
+  "courseTitle": "Advanced Programming in C++",
+  "prerequisites": [
+    "CSCI101"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69864ec36d7ea1e6d9b33be8"
+  },
+  "courseNumber": "CSCI400",
+  "courseTitle": "Large Software Development",
+  "prerequisites": [
+    "CSCI301",
+    "CSCI350"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69864ec36d7ea1e6d9b33be9"
+  },
+  "courseNumber": "CSCI200",
+  "courseTitle": "Data Structures",
+  "prerequisites": [
+    "CSCI101"
+  ]
+}]
